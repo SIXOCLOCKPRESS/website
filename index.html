@@ -95,9 +95,13 @@
     font-size: clamp(2.2rem, 6vw, 3.4rem); letter-spacing: .06em; line-height: 1.1;
   }
   .byline { color: var(--ash); font-style: italic; margin-top: .6rem; }
+  .book {
+    display: block; width: min(80vw, 380px); height: auto; margin: 2rem auto 0;
+  }
   blockquote {
     margin: 2.6rem auto 0; max-width: 34rem;
     font-style: italic; font-size: 1.2rem; line-height: 1.8;
+    text-wrap: pretty;
   }
   blockquote p { margin: 0 0 1.2rem; }
   blockquote p:last-of-type { margin-bottom: 0; }
@@ -138,6 +142,7 @@
     <p class="label">Forthcoming</p>
     <h2 class="book-title">The Saved File</h2>
     <p class="byline">a novella by Steven Clark</p>
+    <img class="book" src="assets/book.jpg" width="960" height="1260" alt="The Saved File in hardcover: a black dust jacket with a red floppy disk on the front" loading="lazy">
     <blockquote>
       <p>Every grey day, the same. Every black night, the game.</p>
       <p>He knew better than to count on anything, but he counted on the game anyway. It was his doorway. What he could actually count on every day, without fail, was the misery he brought in with him. He thought he’d found something steady to hold onto, and the only steady thing was the forest growing inside him.</p>
